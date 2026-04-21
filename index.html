@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diplomado CX — Plaza Imperial</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+  }
+  .header {
+    background: #003087;
+    color: white;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 16px 16px 0 0;
+    padding: 28px 24px 20px;
+    text-align: center;
+  }
+  .poli-logo {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #7fb3e8;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 6px;
+  }
+  .header .sub {
+    font-size: 13px;
+    color: #E8401C;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  .card {
+    background: white;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 0 0 16px 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  .meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e8eef5;
+  }
+  .badge {
+    background: #e8eef5;
+    color: #003087;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+  .badge.orange { background: #fff0eb; color: #E8401C; }
+  .section-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .agenda {
+    list-style: none;
+    margin-bottom: 24px;
+  }
+  .agenda li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f4f8;
+    font-size: 14px;
+    color: #333;
+  }
+  .agenda li:last-child { border-bottom: none; }
+  .num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #003087;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .agenda li .time {
+    margin-left: auto;
+    font-size: 12px;
+    color: #E8401C;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .btn-download {
+    display: block;
+    background: #E8401C;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+    transition: background 0.2s;
+  }
+  .btn-download:hover { background: #c93516; }
+  .btn-pdf {
+    display: block;
+    background: #003087;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .facilitador {
+    background: #f0f4f8;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 13px;
+    color: #444;
+  }
+  .facilitador strong { color: #003087; font-size: 15px; display: block; margin-bottom: 4px; }
+  .facilitador .role { color: #666; font-size: 12px; }
+  .footer {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #aaa;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="poli-logo">Politécnico Grancolombiano</div>
+  <h1>Diplomado en Innovación y<br>Experiencia del Consumidor</h1>
+  <div class="sub">MÓDULO 1 · APERTURA · Plaza Imperial</div>
+</div>
+
+<div class="card">
+  <div class="meta">
+    <span class="badge orange">22 de abril de 2026</span>
+    <span class="badge">7:00 AM · 2 horas</span>
+    <span class="badge">300 participantes</span>
+  </div>
+
+  <div class="section-title">Agenda de la sesión</div>
+  <ul class="agenda">
+    <li><span class="num">1</span> El Golpe de Realidad <span class="time">20 min</span></li>
+    <li><span class="num">2</span> El Espejo <span class="time">25 min</span></li>
+    <li><span class="num">3</span> El Framework que Cambia Todo <span class="time">30 min</span></li>
+    <li><span class="num">4</span> Operación Plaza WOW <span class="time">30 min</span></li>
+    <li><span class="num">5</span> Cierre Ritual <span class="time">15 min</span></li>
+  </ul>
+
+  <div class="section-title">Presentación</div>
+  <a class="btn-download" href="M1_Apertura_PlazaImperial.pdf" download="M1_Apertura_PlazaImperial_22abr2026.pdf">
+    ⬇ Descargar presentación (PDF)
+  </a>
+  <a class="btn-pdf" href="M1_Apertura_PlazaImperial.pdf" target="_blank">
+    👁 Ver presentación en el navegador
+  </a>
+
+  <div class="facilitador">
+    <strong>Jorge Hugo Pérez</strong>
+    <span class="role">Especialista en Experiencia del Consumidor · Docente Universidad EAN</span>
+  </div>
+</div>
+
+<div class="footer">
+  Politécnico Grancolombiano · Plaza Imperial · 2026
+</div>
+
+</body>
+</html>
